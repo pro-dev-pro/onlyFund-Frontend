@@ -1,0 +1,20 @@
+{
+  "private": true,
+  "name": "@cssninja/tairo",
+  "version": "0.0.0",
+  "type": "module",
+  "main": "./nuxt.config.ts",
+  "scripts": {
+    "clean": "rimraf .nuxt .output node_modules"
+  },
+  "dependencies": {
+    "@cssninja/nuxt-toaster": "^0.3.12",
+    "@cssninja/tairo": "file:",
+    "@shuriken-ui/nuxt": "^3.3.0",
+    "@vee-validate/zod": "^4.11.6",
+    "fast-copy": "^3.0.1",
+    "nuxt": "^3.6.5",
+    "vee-validate": "^4.11.6",
+    "zod": "^3.22.2"
+  }
+}

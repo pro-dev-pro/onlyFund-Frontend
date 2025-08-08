@@ -1,0 +1,105 @@
+{
+  "private": true,
+  "name": "tairo",
+  "version": "0.1.4",
+  "type": "module",
+  "main": "./nuxt.config.ts",
+  "engines": {
+    "node": ">=16.15",
+    "pnpm": ">=7"
+  },
+  "scripts": {
+    "dev": "node init && nuxi dev app",
+    "build": "node init && nuxi build app",
+    "generate": "nuxi generate app",
+    "start": "node init && nuxt start",
+    "clean:all": "pnpm -r clean && rimraf .nuxt .output node_modules",
+    "test": "run-p test:*",
+    "test:tsc-demo": "nuxi typecheck app",
+    "test:lint": "run-s lint:eslint lint:prettier",
+    "lint": "run-s lint:eslint:fix lint:eslint:fix-demo lint:prettier:fix",
+    "lint:prettier": "prettier --check \"./*/.(ts|vue|css|md)\"",
+    "lint:prettier:fix": "prettier --write \"./*/.(ts|vue|css|md)\"",
+    "lint:eslint": "eslint -c .eslintrc.cjs  --ext .vue,.ts .",
+    "lint:eslint:fix": "eslint -c .eslintrc.cjs --fix --ext .vue,.ts .",
+    "lint:eslint:fix-demo": "eslint -c layers/documentation/examples/.eslintrc.cjs --fix --ext .vue layers/documentation/examples"
+  },
+  "devDependencies": {
+    "@iconify/json": "2.2.232",
+    "@nuxt/types": "^2.18.1",
+    "@types/fs-extra": "11.0.4",
+    "@typescript-eslint/eslint-plugin": "8.0.0",
+    "app": "^0.1.0",
+    "eslint": "9.8.0",
+    "eslint-config-prettier": "9.1.0",
+    "eslint-plugin-prettier-vue": "5.0.0",
+    "eslint-plugin-tailwindcss": "3.17.4",
+    "eslint-plugin-vue": "9.27.0",
+    "eslint-plugin-vuejs-accessibility": "2.4.1",
+    "esno": "4.7.0",
+    "fs-extra": "11.2.0",
+    "lint-staged": "15.2.7",
+    "npm-run-all": "4.1.5",
+    "nuxt": "^3.13.0",
+    "prettier": "3.3.3",
+    "rimraf": "6.0.1",
+    "std-env": "3.7.0",
+    "tailwindcss": "3.4.7",
+    "typescript": "5.5.4",
+    "vue-tsc": "2.0.29"
+  },
+  "gitHooks": {
+    "pre-commit": "lint-staged"
+  },
+  "lint-staged": {
+    "*.(ts|vue)": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.md": [
+      "prettier --write"
+    ]
+  },
+  "pnpm": {
+    "peerDependencyRules": {
+      "ignoreMissing": [
+        "vite",
+        "@unhead/vue",
+        "webpack"
+      ]
+    },
+    "engines": {
+      "npm": "^1.0.20"
+    }
+  },
+  "dependencies": {
+    "@cssninja/nuxt-toaster": "^0.3.12",
+    "@fontsource-variable/fira-code": "^5.0.19",
+    "@fontsource-variable/inter": "^5.0.20",
+    "@fontsource-variable/karla": "^5.0.22",
+    "@headlessui/vue": "^1.7.22",
+    "@nuxtjs/tailwindcss": "^6.12.1",
+    "@pinia/nuxt": "^0.5.4",
+    "@shuriken-ui/tailwind": "^3.1.3",
+    "@vee-validate/zod": "^4.13.2",
+    "@vueuse/core": "^10.11.1",
+    "apexcharts": "^3.53.0",
+    "chroma-js": "^2.6.0",
+    "country-codes-list": "^1.6.11",
+    "date-fns": "^3.6.0",
+    "dotenv": "^8.2.0",
+    "jwt-decode": "^4.0.0",
+    "moment": "^2.30.1",
+    "nitro": "^0.0.0",
+    "nitropack": "^2.9.7",
+    "node-fetch": "^3.3.2",
+    "nuxt-swiper": "^1.2.2",
+    "nuxt3-meta-pixel": "^1.0.9",
+    "tairo": "file:",
+    "uuid": "^10.0.0",
+    "vue-axe": "^2.4.4",
+    "vue-country-dropdown": "^2.0.8",
+    "vue3-apexcharts": "^1.6.0",
+    "vue3-carousel": "^0.3.3"
+  }
+}

@@ -1,0 +1,19 @@
+export class Broker {
+  platformName?: string = ''
+  asMetaquotesfour?: boolean = false
+  asMetaquotes?: boolean = false
+  asDxtrader?: boolean = false
+  asCtrader?: boolean = false
+  brokerName?: string = ''
+  createdAt?: string = ''
+  createdBy?: string = ''
+  id?: string = ''
+  isDefault?: boolean = false
+  isActive?: boolean = false
+  login?: number = 0
+  password?: string = ''
+  server?: string = ''
+  updatedAt?: string = ''
+  updatedBy?: string = ''
+  isSelected?: boolean = false
+}
